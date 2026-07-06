@@ -16,7 +16,7 @@ def send_application(recruiter_email):
     # --- CONFIGURATION ---
     sender_email = os.getenv("SENDER_EMAIL")
     app_password = os.getenv("APP_PASSWORD")
-    candidate_name = os.getenv("RECIPIENT_NAME", "Aman")
+    candidate_name = os.getenv("RECIPIENT_NAME")
     filename = "resume.pdf" # Make sure this file is in your folder!
     
     msg = MIMEMultipart()
